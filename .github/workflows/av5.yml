@@ -22,17 +22,17 @@ jobs:
       - name: Compilar e testar todos os modulos
         shell: bash
         run: bash mvnw --batch-mode --no-transfer-progress clean verify
-      - name: Iniciar seis processos nativos no Windows
+      - name: Iniciar, verificar e encerrar processos nativos no Windows
         if: runner.os == 'Windows'
         shell: pwsh
-        run: ./INICIAR.ps1
-      - name: Integracao HTTP nativa no Windows
-        if: runner.os == 'Windows'
-        run: python scripts/verificar-integracao.py
-      - name: Encerrar somente os processos do teste
-        if: always() && runner.os == 'Windows'
-        shell: pwsh
-        run: ./PARAR.ps1
+        run: |
+          try {
+            ./INICIAR.ps1
+            python scripts/verificar-integracao.py
+            if ($LASTEXITCODE -ne 0) { throw 'A integracao HTTP retornou falha' }
+          } finally {
+            ./PARAR.ps1
+          }
   distribuido:
     runs-on: ubuntu-24.04
     steps:
