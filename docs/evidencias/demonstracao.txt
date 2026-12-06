@@ -1,0 +1,52 @@
+Venda criada: 1
+{
+  "_links": {
+    "self": {
+      "href": "http://127.0.0.1:18084/vendas/1"
+    },
+    "collection": {
+      "href": "http://127.0.0.1:18084/vendas"
+    },
+    "inicio": {
+      "href": "http://127.0.0.1:18084/"
+    },
+    "atualizar": {
+      "href": "http://127.0.0.1:18084/vendas/1"
+    },
+    "excluir": {
+      "href": "http://127.0.0.1:18084/vendas/1"
+    },
+    "empresa": {
+      "href": "http://127.0.0.1:18084/empresas/2"
+    },
+    "cliente": {
+      "href": "http://127.0.0.1:18084/usuarios/2"
+    },
+    "funcionario": {
+      "href": "http://127.0.0.1:18084/usuarios/3"
+    },
+    "mercadorias": {
+      "href": "http://127.0.0.1:18084/mercadorias/1"
+    },
+    "servicos": {
+      "href": "http://127.0.0.1:18084/servicos/1"
+    },
+    "veiculo": {
+      "href": "http://127.0.0.1:18084/veiculos/1"
+    }
+  },
+  "id": 1,
+  "identificacao": "VENDA-1795393028199",
+  "cadastro": "2026-11-22",
+  "empresaId": 2,
+  "clienteId": 2,
+  "funcionarioId": 3,
+  "veiculoId": 1,
+  "mercadoriasIds": [
+    1
+  ],
+  "servicosIds": [
+    1
+  ]
+}
+AV4: login do administrador, cadastro completo e consulta da compra pelo cliente aprovados.

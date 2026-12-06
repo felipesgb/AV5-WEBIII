@@ -1,0 +1,8 @@
+ Container autobots-av5-automanager-1 Stopping
+ Container autobots-av5-automanager-1 Stopped
+Origem parada: as cinco APIs retornaram 503, sem liberar dados nem tratar falha como lista vazia.
+ Container autobots-av5-automanager-1 Starting
+ Container autobots-av5-automanager-1 Started
+ Container autobots-av5-clientes-api-1 Restarting
+ Container autobots-av5-clientes-api-1 Started
+AV5 JAVA: RECUPERACAO APROVADA. Dados H2 e JWT preservados; APIs voltaram a consultar e clientes-api reiniciou independentemente.

@@ -1,0 +1,210 @@
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ----------------------< com.autobots:automanager >----------------------
+[INFO] Building automanager 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ automanager ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ automanager ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 79 source files with javac [debug parameters release 17] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automanager ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ automanager ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 7 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] /C:/Users/felip/Documents/Codex/2026-11-22/salve-negao/outputs/AV4-WEBIII/automanager/src/test/java/com/autobots/automanager/BaseAv3Tests.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/felip/Documents/Codex/2026-11-22/salve-negao/outputs/AV4-WEBIII/automanager/src/test/java/com/autobots/automanager/BaseAv3Tests.java: Recompile with -Xlint:deprecation for details.
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ automanager ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.autobots.automanager.AtualizadoresTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.147 s -- in com.autobots.automanager.AtualizadoresTests
+[INFO] Running com.autobots.automanager.AutomanagerApplicationTests
+21:14:27.339 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.automanager.AutomanagerApplicationTests]: AutomanagerApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:14:27.426 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.AutomanagerApplicationTests
+21:14:27.510 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.automanager.AutomanagerApplicationTests]: AutomanagerApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:14:27.511 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.AutomanagerApplicationTests
+21:14:27.568 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-22T21:14:27.833-03:00  INFO 30540 --- [           main] c.a.a.AutomanagerApplicationTests        : Starting AutomanagerApplicationTests using Java 17.0.20.1 with PID 30540 (started by felip in C:\Users\felip\Documents\Codex\2026-11-22\salve-negao\outputs\AV4-WEBIII\automanager)
+2026-11-22T21:14:27.837-03:00  INFO 30540 --- [           main] c.a.a.AutomanagerApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T21:14:28.517-03:00  INFO 30540 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-22T21:14:28.592-03:00  INFO 30540 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 63 ms. Found 4 JPA repository interfaces.
+2026-11-22T21:14:29.217-03:00  INFO 30540 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-22T21:14:29.320-03:00  INFO 30540 --- [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-11-22T21:14:29.852-03:00  INFO 30540 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-22T21:14:29.882-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-22T21:14:30.031-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:automanager-test user=SA
+2026-11-22T21:14:30.033-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-22T21:14:30.084-03:00  INFO 30540 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:automanager-test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: AUTOMANAGER-TEST/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-22T21:14:31.291-03:00  INFO 30540 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-22T21:14:31.403-03:00  INFO 30540 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T21:14:31.658-03:00  INFO 30540 --- [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-22T21:14:33.872-03:00  INFO 30540 --- [           main] c.a.a.AutomanagerApplicationTests        : Started AutomanagerApplicationTests in 6.314 seconds (process running for 7.564)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.078 s -- in com.autobots.automanager.AutomanagerApplicationTests
+[INFO] Running com.autobots.automanager.BaseAv3Tests
+2026-11-22T21:14:34.253-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.BaseAv3Tests]: BaseAv3Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:34.261-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.BaseAv3Tests
+2026-11-22T21:14:34.263-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.BaseAv3Tests]: BaseAv3Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:34.265-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.BaseAv3Tests
+2026-11-22T21:14:34.270-03:00  INFO 30540 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-22T21:14:34.300-03:00  INFO 30540 --- [           main] com.autobots.automanager.BaseAv3Tests    : Starting BaseAv3Tests using Java 17.0.20.1 with PID 30540 (started by felip in C:\Users\felip\Documents\Codex\2026-11-22\salve-negao\outputs\AV4-WEBIII\automanager)
+2026-11-22T21:14:34.300-03:00  INFO 30540 --- [           main] com.autobots.automanager.BaseAv3Tests    : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T21:14:34.512-03:00  INFO 30540 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-22T21:14:34.535-03:00  INFO 30540 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 4 JPA repository interfaces.
+2026-11-22T21:14:34.645-03:00  INFO 30540 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-22T21:14:34.679-03:00  INFO 30540 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-22T21:14:34.680-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-22T21:14:34.682-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:automanager-test user=SA
+2026-11-22T21:14:34.682-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-22T21:14:34.683-03:00  INFO 30540 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:automanager-test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: AUTOMANAGER-TEST/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-22T21:14:34.909-03:00  INFO 30540 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-22T21:14:34.959-03:00  INFO 30540 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T21:14:35.295-03:00  INFO 30540 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-22T21:14:35.295-03:00  INFO 30540 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-22T21:14:35.298-03:00  INFO 30540 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-11-22T21:14:35.334-03:00  INFO 30540 --- [           main] com.autobots.automanager.BaseAv3Tests    : Started BaseAv3Tests in 1.064 seconds (process running for 9.026)
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.852 s -- in com.autobots.automanager.BaseAv3Tests
+[INFO] Running com.autobots.automanager.CrudApiTests
+2026-11-22T21:14:37.105-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.CrudApiTests]: CrudApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:37.108-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.CrudApiTests
+2026-11-22T21:14:37.109-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.CrudApiTests]: CrudApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:37.110-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.CrudApiTests
+2026-11-22T21:14:37.764-03:00  WARN 30540 --- [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 23505, SQLState: 23505
+2026-11-22T21:14:37.764-03:00  WARN 30540 --- [           main] org.hibernate.orm.jdbc.error             : Unique index or primary key violation: "PUBLIC.CONSTRAINT_DE INDEX PUBLIC.CONSTRAINT_INDEX_D ON PUBLIC.DOCUMENTO(NUMERO NULLS FIRST) VALUES ( /* 4 */ '123456' )"; SQL statement:
+insert into documento (data_emissao,numero,tipo,id) values (?,?,?,default) [23505-240]
+2026-11-22T21:14:37.782-03:00  WARN 30540 --- [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 23505, SQLState: 23505
+2026-11-22T21:14:37.782-03:00  WARN 30540 --- [           main] org.hibernate.orm.jdbc.error             : Unique index or primary key violation: "PUBLIC.CONSTRAINT_DE INDEX PUBLIC.CONSTRAINT_INDEX_D ON PUBLIC.DOCUMENTO(NUMERO NULLS FIRST) VALUES ( /* 4 */ '123456' )"; SQL statement:
+update documento set data_emissao=?,numero=?,tipo=? where id=? [23505-240]
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.968 s -- in com.autobots.automanager.CrudApiTests
+[INFO] Running com.autobots.automanager.HipermidiaApiTests
+2026-11-22T21:14:38.073-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.HipermidiaApiTests]: HipermidiaApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:38.076-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.HipermidiaApiTests
+2026-11-22T21:14:38.077-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.HipermidiaApiTests]: HipermidiaApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:38.079-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.HipermidiaApiTests
+2026-11-22T21:14:38.643-03:00  WARN 30540 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotSupportedException: Content-Type 'text/plain;charset=UTF-8' is not supported]
+2026-11-22T21:14:38.647-03:00  WARN 30540 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'DELETE' is not supported]
+2026-11-22T21:14:38.650-03:00  WARN 30540 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotAcceptableException: No acceptable representation]
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.683 s -- in com.autobots.automanager.HipermidiaApiTests
+[INFO] Running com.autobots.automanager.SegurancaApiTests
+2026-11-22T21:14:38.759-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.SegurancaApiTests]: SegurancaApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:38.762-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.SegurancaApiTests
+2026-11-22T21:14:38.763-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.SegurancaApiTests]: SegurancaApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:38.764-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.SegurancaApiTests
+2026-11-22T21:14:38.825-03:00  INFO 30540 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-22T21:14:38.847-03:00  INFO 30540 --- [           main] c.a.automanager.SegurancaApiTests        : Starting SegurancaApiTests using Java 17.0.20.1 with PID 30540 (started by felip in C:\Users\felip\Documents\Codex\2026-11-22\salve-negao\outputs\AV4-WEBIII\automanager)
+2026-11-22T21:14:38.847-03:00  INFO 30540 --- [           main] c.a.automanager.SegurancaApiTests        : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T21:14:39.031-03:00  INFO 30540 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-22T21:14:39.049-03:00  INFO 30540 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 4 JPA repository interfaces.
+2026-11-22T21:14:39.112-03:00  INFO 30540 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-22T21:14:39.144-03:00  INFO 30540 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-22T21:14:39.146-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-11-22T21:14:39.148-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:seguranca-av4 user=SA
+2026-11-22T21:14:39.148-03:00  INFO 30540 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-11-22T21:14:39.149-03:00  INFO 30540 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:seguranca-av4]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SEGURANCA-AV4/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-22T21:14:39.350-03:00  INFO 30540 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-22T21:14:39.375-03:00  INFO 30540 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T21:14:39.623-03:00  INFO 30540 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-22T21:14:39.623-03:00  INFO 30540 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-22T21:14:39.624-03:00  INFO 30540 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-11-22T21:14:39.647-03:00  INFO 30540 --- [           main] c.a.automanager.SegurancaApiTests        : Started SegurancaApiTests in 0.824 seconds (process running for 13.339)
+2026-11-22T21:14:42.439-03:00  WARN 30540 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> com.autobots.automanager.seguranca.AutenticacaoControle.entrar(com.autobots.automanager.seguranca.AutenticacaoControle$Login): [Field error in object 'login' on field 'senha': rejected value [null]; codes [NotBlank.login.senha,NotBlank.senha,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [login.senha,senha]; arguments []; default message [senha]]; default message [must not be blank]] ]
+[INFO] Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.128 s -- in com.autobots.automanager.SegurancaApiTests
+[INFO] Running com.autobots.automanager.SerializacaoAv3Tests
+2026-11-22T21:14:42.888-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.SerializacaoAv3Tests]: SerializacaoAv3Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:42.889-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.SerializacaoAv3Tests
+2026-11-22T21:14:42.890-03:00  INFO 30540 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.SerializacaoAv3Tests]: SerializacaoAv3Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-22T21:14:42.891-03:00  INFO 30540 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.SerializacaoAv3Tests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.autobots.automanager.SerializacaoAv3Tests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 102, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ automanager ---
+[INFO] Building jar: C:\Users\felip\Documents\Codex\2026-11-22\salve-negao\outputs\AV4-WEBIII\automanager\target\automanager-0.0.1-SNAPSHOT.jar
+[INFO]
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ automanager ---
+[INFO] Replacing main artifact C:\Users\felip\Documents\Codex\2026-11-22\salve-negao\outputs\AV4-WEBIII\automanager\target\automanager-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\felip\Documents\Codex\2026-11-22\salve-negao\outputs\AV4-WEBIII\automanager\target\automanager-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  25.142 s
+[INFO] Finished at: 2026-11-22T21:14:44-03:00
+[INFO] ------------------------------------------------------------------------

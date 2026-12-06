@@ -1,0 +1,265 @@
+name: autobots-av5
+services:
+  automanager:
+    build:
+      context: .
+      args:
+        MODULO: automanager
+        VERSAO: 0.0.1-SNAPSHOT
+    image: autobots-av5-automanager:local
+    restart: unless-stopped
+    init: true
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Execute PREPARAR.ps1 ou PREPARAR.sh}
+      AUTOBOTS_ADMIN_USER: ${AUTOBOTS_ADMIN_USER:-admin}
+      AUTOBOTS_ADMIN_PASSWORD: ${AUTOBOTS_ADMIN_PASSWORD:?Execute PREPARAR}
+    ports:
+      - 127.0.0.1:8080:8080
+    networks:
+      - autobots-net
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 768m
+    healthcheck:
+      test:
+        - CMD
+        - curl
+        - --fail
+        - --silent
+        - http://127.0.0.1:8080/health
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 40s
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "3"
+    volumes:
+      - automanager-data:/app/data
+  clientes-api:
+    build:
+      context: .
+      args:
+        MODULO: clientes-api
+        VERSAO: 1.0.0
+    image: autobots-av5-clientes-api:local
+    restart: unless-stopped
+    init: true
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Execute PREPARAR.ps1 ou PREPARAR.sh}
+      AUTOMANAGER_URL: http://automanager:8080
+    ports:
+      - 127.0.0.1:8081:8081
+    networks:
+      - autobots-net
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 384m
+    healthcheck:
+      test:
+        - CMD
+        - curl
+        - --fail
+        - --silent
+        - http://127.0.0.1:8081/health
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 40s
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "3"
+    depends_on:
+      automanager:
+        condition: service_healthy
+  funcionarios-api:
+    build:
+      context: .
+      args:
+        MODULO: funcionarios-api
+        VERSAO: 1.0.0
+    image: autobots-av5-funcionarios-api:local
+    restart: unless-stopped
+    init: true
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Execute PREPARAR.ps1 ou PREPARAR.sh}
+      AUTOMANAGER_URL: http://automanager:8080
+    ports:
+      - 127.0.0.1:8082:8082
+    networks:
+      - autobots-net
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 384m
+    healthcheck:
+      test:
+        - CMD
+        - curl
+        - --fail
+        - --silent
+        - http://127.0.0.1:8082/health
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 40s
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "3"
+    depends_on:
+      automanager:
+        condition: service_healthy
+  catalogo-api:
+    build:
+      context: .
+      args:
+        MODULO: catalogo-api
+        VERSAO: 1.0.0
+    image: autobots-av5-catalogo-api:local
+    restart: unless-stopped
+    init: true
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Execute PREPARAR.ps1 ou PREPARAR.sh}
+      AUTOMANAGER_URL: http://automanager:8080
+    ports:
+      - 127.0.0.1:8083:8083
+    networks:
+      - autobots-net
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 384m
+    healthcheck:
+      test:
+        - CMD
+        - curl
+        - --fail
+        - --silent
+        - http://127.0.0.1:8083/health
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 40s
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "3"
+    depends_on:
+      automanager:
+        condition: service_healthy
+  vendas-api:
+    build:
+      context: .
+      args:
+        MODULO: vendas-api
+        VERSAO: 1.0.0
+    image: autobots-av5-vendas-api:local
+    restart: unless-stopped
+    init: true
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Execute PREPARAR.ps1 ou PREPARAR.sh}
+      AUTOMANAGER_URL: http://automanager:8080
+    ports:
+      - 127.0.0.1:8084:8084
+    networks:
+      - autobots-net
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 384m
+    healthcheck:
+      test:
+        - CMD
+        - curl
+        - --fail
+        - --silent
+        - http://127.0.0.1:8084/health
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 40s
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "3"
+    depends_on:
+      automanager:
+        condition: service_healthy
+  veiculos-api:
+    build:
+      context: .
+      args:
+        MODULO: veiculos-api
+        VERSAO: 1.0.0
+    image: autobots-av5-veiculos-api:local
+    restart: unless-stopped
+    init: true
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Execute PREPARAR.ps1 ou PREPARAR.sh}
+      AUTOMANAGER_URL: http://automanager:8080
+    ports:
+      - 127.0.0.1:8085:8085
+    networks:
+      - autobots-net
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 384m
+    healthcheck:
+      test:
+        - CMD
+        - curl
+        - --fail
+        - --silent
+        - http://127.0.0.1:8085/health
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 40s
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "3"
+    depends_on:
+      automanager:
+        condition: service_healthy
+networks:
+  autobots-net:
+    driver: bridge
+volumes:
+  automanager-data: {}

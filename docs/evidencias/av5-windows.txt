@@ -1,0 +1,671 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO]
+[INFO] automanager                                                        [jar]
+[INFO] AutoBots AV5 - integracao HTTP                                     [pom]
+[INFO] api-comum                                                          [jar]
+[INFO] clientes-api                                                       [jar]
+[INFO] funcionarios-api                                                   [jar]
+[INFO] catalogo-api                                                       [jar]
+[INFO] vendas-api                                                         [jar]
+[INFO] veiculos-api                                                       [jar]
+[INFO]
+[INFO] ----------------------< com.autobots:automanager >----------------------
+[INFO] Building automanager 0.0.1-SNAPSHOT                                [1/8]
+[INFO]   from automanager\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- clean:3.5.0:clean (default-clean) @ automanager ---
+[INFO] Deleting C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\automanager\target
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ automanager ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ automanager ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 81 source files with javac [debug parameters release 17] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automanager ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ automanager ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] /C:/Users/felip/Documents/Codex/2026-11-16/cara/outputs/AV5-WEBIII/automanager/src/test/java/com/autobots/automanager/BaseAv3Tests.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/felip/Documents/Codex/2026-11-16/cara/outputs/AV5-WEBIII/automanager/src/test/java/com/autobots/automanager/BaseAv3Tests.java: Recompile with -Xlint:deprecation for details.
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ automanager ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.autobots.automanager.AtualizadoresTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.152 s -- in com.autobots.automanager.AtualizadoresTests
+[INFO] Running com.autobots.automanager.AutomanagerApplicationTests
+18:52:22.469 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.automanager.AutomanagerApplicationTests]: AutomanagerApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:52:22.565 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.AutomanagerApplicationTests
+18:52:22.661 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.automanager.AutomanagerApplicationTests]: AutomanagerApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:52:22.662 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.AutomanagerApplicationTests
+18:52:22.722 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:52:23.044-03:00  INFO 10568 --- [           main] c.a.a.AutomanagerApplicationTests        : Starting AutomanagerApplicationTests using Java 17.0.20.1 with PID 10568 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\automanager)
+2026-12-06T18:52:23.046-03:00  INFO 10568 --- [           main] c.a.a.AutomanagerApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:52:23.812-03:00  INFO 10568 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T18:52:23.889-03:00  INFO 10568 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 64 ms. Found 4 JPA repository interfaces.
+2026-12-06T18:52:24.558-03:00  INFO 10568 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06T18:52:24.674-03:00  INFO 10568 --- [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-06T18:52:25.384-03:00  INFO 10568 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T18:52:25.425-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T18:52:25.642-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:automanager-test user=SA
+2026-12-06T18:52:25.644-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T18:52:25.712-03:00  INFO 10568 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:automanager-test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: AUTOMANAGER-TEST/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T18:52:27.253-03:00  INFO 10568 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T18:52:27.370-03:00  INFO 10568 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T18:52:27.637-03:00  INFO 10568 --- [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T18:52:29.746-03:00  INFO 10568 --- [           main] c.a.a.AutomanagerApplicationTests        : Started AutomanagerApplicationTests in 7.033 seconds (process running for 8.438)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.809 s -- in com.autobots.automanager.AutomanagerApplicationTests
+[INFO] Running com.autobots.automanager.BaseAv3Tests
+2026-12-06T18:52:30.107-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.BaseAv3Tests]: BaseAv3Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:30.116-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.BaseAv3Tests
+2026-12-06T18:52:30.117-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.BaseAv3Tests]: BaseAv3Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:30.120-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.BaseAv3Tests
+2026-12-06T18:52:30.127-03:00  INFO 10568 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:52:30.153-03:00  INFO 10568 --- [           main] com.autobots.automanager.BaseAv3Tests    : Starting BaseAv3Tests using Java 17.0.20.1 with PID 10568 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\automanager)
+2026-12-06T18:52:30.153-03:00  INFO 10568 --- [           main] com.autobots.automanager.BaseAv3Tests    : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:52:30.375-03:00  INFO 10568 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T18:52:30.396-03:00  INFO 10568 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 4 JPA repository interfaces.
+2026-12-06T18:52:30.491-03:00  INFO 10568 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06T18:52:30.525-03:00  INFO 10568 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T18:52:30.526-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-06T18:52:30.527-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:automanager-test user=SA
+2026-12-06T18:52:30.528-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-06T18:52:30.528-03:00  INFO 10568 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:automanager-test]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: AUTOMANAGER-TEST/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T18:52:30.735-03:00  INFO 10568 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T18:52:30.782-03:00  INFO 10568 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T18:52:31.113-03:00  INFO 10568 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:52:31.113-03:00  INFO 10568 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:52:31.115-03:00  INFO 10568 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-06T18:52:31.149-03:00  INFO 10568 --- [           main] com.autobots.automanager.BaseAv3Tests    : Started BaseAv3Tests in 1.023 seconds (process running for 9.84)
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.734 s -- in com.autobots.automanager.BaseAv3Tests
+[INFO] Running com.autobots.automanager.CrudApiTests
+2026-12-06T18:52:32.842-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.CrudApiTests]: CrudApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:32.845-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.CrudApiTests
+2026-12-06T18:52:32.846-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.CrudApiTests]: CrudApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:32.847-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.CrudApiTests
+2026-12-06T18:52:33.733-03:00  WARN 10568 --- [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 23505, SQLState: 23505
+2026-12-06T18:52:33.733-03:00  WARN 10568 --- [           main] org.hibernate.orm.jdbc.error             : Unique index or primary key violation: "PUBLIC.CONSTRAINT_DE INDEX PUBLIC.CONSTRAINT_INDEX_D ON PUBLIC.DOCUMENTO(NUMERO NULLS FIRST) VALUES ( /* 4 */ '123456' )"; SQL statement:
+insert into documento (data_emissao,numero,tipo,id) values (?,?,?,default) [23505-240]
+2026-12-06T18:52:33.764-03:00  WARN 10568 --- [           main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 23505, SQLState: 23505
+2026-12-06T18:52:33.764-03:00  WARN 10568 --- [           main] org.hibernate.orm.jdbc.error             : Unique index or primary key violation: "PUBLIC.CONSTRAINT_DE INDEX PUBLIC.CONSTRAINT_INDEX_D ON PUBLIC.DOCUMENTO(NUMERO NULLS FIRST) VALUES ( /* 4 */ '123456' )"; SQL statement:
+update documento set data_emissao=?,numero=?,tipo=? where id=? [23505-240]
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.338 s -- in com.autobots.automanager.CrudApiTests
+[INFO] Running com.autobots.automanager.HipermidiaApiTests
+2026-12-06T18:52:34.182-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.HipermidiaApiTests]: HipermidiaApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:34.185-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.HipermidiaApiTests
+2026-12-06T18:52:34.187-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.HipermidiaApiTests]: HipermidiaApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:34.188-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.HipermidiaApiTests
+2026-12-06T18:52:34.992-03:00  WARN 10568 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotSupportedException: Content-Type 'text/plain;charset=UTF-8' is not supported]
+2026-12-06T18:52:34.999-03:00  WARN 10568 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'DELETE' is not supported]
+2026-12-06T18:52:35.002-03:00  WARN 10568 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotAcceptableException: No acceptable representation]
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.937 s -- in com.autobots.automanager.HipermidiaApiTests
+[INFO] Running com.autobots.automanager.IntegracaoAv5Tests
+2026-12-06T18:52:35.121-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.IntegracaoAv5Tests]: IntegracaoAv5Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:35.124-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.IntegracaoAv5Tests
+2026-12-06T18:52:35.125-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.IntegracaoAv5Tests]: IntegracaoAv5Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:35.126-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.IntegracaoAv5Tests
+2026-12-06T18:52:35.180-03:00  INFO 10568 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:52:35.216-03:00  INFO 10568 --- [           main] c.a.automanager.IntegracaoAv5Tests       : Starting IntegracaoAv5Tests using Java 17.0.20.1 with PID 10568 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\automanager)
+2026-12-06T18:52:35.217-03:00  INFO 10568 --- [           main] c.a.automanager.IntegracaoAv5Tests       : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:52:35.415-03:00  INFO 10568 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T18:52:35.435-03:00  INFO 10568 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 4 JPA repository interfaces.
+2026-12-06T18:52:35.507-03:00  INFO 10568 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06T18:52:35.544-03:00  INFO 10568 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T18:52:35.545-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-06T18:52:35.547-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:integracao-av5 user=SA
+2026-12-06T18:52:35.547-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-06T18:52:35.547-03:00  INFO 10568 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:integracao-av5]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: INTEGRACAO-AV5/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T18:52:35.743-03:00  INFO 10568 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T18:52:35.769-03:00  INFO 10568 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T18:52:36.025-03:00  INFO 10568 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:52:36.025-03:00  INFO 10568 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:52:36.026-03:00  INFO 10568 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-06T18:52:36.053-03:00  INFO 10568 --- [           main] c.a.automanager.IntegracaoAv5Tests       : Started IntegracaoAv5Tests in 0.873 seconds (process running for 14.744)
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.632 s -- in com.autobots.automanager.IntegracaoAv5Tests
+[INFO] Running com.autobots.automanager.SegurancaApiTests
+2026-12-06T18:52:41.755-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.SegurancaApiTests]: SegurancaApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:41.758-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.SegurancaApiTests
+2026-12-06T18:52:41.759-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.SegurancaApiTests]: SegurancaApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:41.760-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.SegurancaApiTests
+2026-12-06T18:52:41.811-03:00  INFO 10568 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:52:41.827-03:00  INFO 10568 --- [           main] c.a.automanager.SegurancaApiTests        : Starting SegurancaApiTests using Java 17.0.20.1 with PID 10568 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\automanager)
+2026-12-06T18:52:41.827-03:00  INFO 10568 --- [           main] c.a.automanager.SegurancaApiTests        : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:52:41.948-03:00  INFO 10568 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T18:52:41.960-03:00  INFO 10568 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 4 JPA repository interfaces.
+2026-12-06T18:52:42.002-03:00  INFO 10568 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06T18:52:42.021-03:00  INFO 10568 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T18:52:42.022-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-06T18:52:42.023-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection conn30: url=jdbc:h2:mem:seguranca-av4 user=SA
+2026-12-06T18:52:42.023-03:00  INFO 10568 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-06T18:52:42.024-03:00  INFO 10568 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:seguranca-av4]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SEGURANCA-AV4/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T18:52:42.154-03:00  INFO 10568 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T18:52:42.172-03:00  INFO 10568 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T18:52:42.338-03:00  INFO 10568 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:52:42.338-03:00  INFO 10568 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:52:42.339-03:00  INFO 10568 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-06T18:52:42.357-03:00  INFO 10568 --- [           main] c.a.automanager.SegurancaApiTests        : Started SegurancaApiTests in 0.546 seconds (process running for 21.048)
+2026-12-06T18:52:44.191-03:00  WARN 10568 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> com.autobots.automanager.seguranca.AutenticacaoControle.entrar(com.autobots.automanager.seguranca.AutenticacaoControle$Login): [Field error in object 'login' on field 'senha': rejected value [null]; codes [NotBlank.login.senha,NotBlank.senha,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [login.senha,senha]; arguments []; default message [senha]]; default message [must not be blank]] ]
+[INFO] Tests run: 40, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.784 s -- in com.autobots.automanager.SegurancaApiTests
+[INFO] Running com.autobots.automanager.SerializacaoAv3Tests
+2026-12-06T18:52:44.539-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.SerializacaoAv3Tests]: SerializacaoAv3Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:44.540-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.SerializacaoAv3Tests
+2026-12-06T18:52:44.541-03:00  INFO 10568 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.autobots.automanager.SerializacaoAv3Tests]: SerializacaoAv3Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T18:52:44.542-03:00  INFO 10568 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.autobots.automanager.AutomanagerApplication for test class com.autobots.automanager.SerializacaoAv3Tests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.autobots.automanager.SerializacaoAv3Tests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 126, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ automanager ---
+[INFO] Building jar: C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\automanager\target\automanager-0.0.1-SNAPSHOT.jar
+[INFO]
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ automanager ---
+[INFO] Replacing main artifact C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\automanager\target\automanager-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\automanager\target\automanager-0.0.1-SNAPSHOT.jar.original
+[INFO]
+[INFO] ----------------------< com.autobots:av5-webiii >-----------------------
+[INFO] Building AutoBots AV5 - integracao HTTP 1.0.0                      [2/8]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO]
+[INFO] --- clean:3.5.0:clean (default-clean) @ av5-webiii ---
+[INFO]
+[INFO] -----------------------< com.autobots:api-comum >-----------------------
+[INFO] Building api-comum 1.0.0                                           [3/8]
+[INFO]   from api-comum\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- clean:3.5.0:clean (default-clean) @ api-comum ---
+[INFO] Deleting C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\api-comum\target
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ api-comum ---
+[INFO] skip non existing resourceDirectory C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\api-comum\src\main\resources
+[INFO] skip non existing resourceDirectory C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\api-comum\src\main\resources
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ api-comum ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug parameters release 17] to target\classes
+[INFO] /C:/Users/felip/Documents/Codex/2026-11-16/cara/outputs/AV5-WEBIII/api-comum/src/main/java/com/autobots/integracao/AutomanagerCliente.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/felip/Documents/Codex/2026-11-16/cara/outputs/AV5-WEBIII/api-comum/src/main/java/com/autobots/integracao/AutomanagerCliente.java: Recompile with -Xlint:deprecation for details.
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ api-comum ---
+[INFO] skip non existing resourceDirectory C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\api-comum\src\test\resources
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ api-comum ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ api-comum ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.autobots.integracao.ApiComumTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:52:48.334-03:00  INFO 27848 --- [           main] com.autobots.integracao.ApiComumTests    : Starting ApiComumTests using Java 17.0.20.1 with PID 27848 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\api-comum)
+2026-12-06T18:52:48.338-03:00  INFO 27848 --- [           main] com.autobots.integracao.ApiComumTests    : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:52:49.743-03:00  INFO 27848 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:52:49.743-03:00  INFO 27848 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:52:49.747-03:00  INFO 27848 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-06T18:52:49.857-03:00  INFO 27848 --- [           main] com.autobots.integracao.ApiComumTests    : Started ApiComumTests in 1.777 seconds (process running for 2.838)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T18:52:50.720-03:00  WARN 27848 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.466 s -- in com.autobots.integracao.ApiComumTests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ api-comum ---
+[INFO] Building jar: C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\api-comum\target\api-comum-1.0.0.jar
+[INFO]
+[INFO] ---------------------< com.autobots:clientes-api >----------------------
+[INFO] Building clientes-api 1.0.0                                        [4/8]
+[INFO]   from clientes-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- clean:3.5.0:clean (default-clean) @ clientes-api ---
+[INFO] Deleting C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\clientes-api\target
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ clientes-api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ clientes-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ clientes-api ---
+[INFO] skip non existing resourceDirectory C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\clientes-api\src\test\resources
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ clientes-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ clientes-api ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.autobots.clientes.ClientesApiTests
+18:52:54.237 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.clientes.ClientesApiTests]: ClientesApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:52:54.345 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.clientes.ClientesApplication for test class com.autobots.clientes.ClientesApiTests
+18:52:54.430 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.clientes.ClientesApiTests]: ClientesApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:52:54.432 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.clientes.ClientesApplication for test class com.autobots.clientes.ClientesApiTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:52:54.752-03:00  INFO 3048 --- [clientes-api] [           main] com.autobots.clientes.ClientesApiTests   : Starting ClientesApiTests using Java 17.0.20.1 with PID 3048 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\clientes-api)
+2026-12-06T18:52:54.754-03:00  INFO 3048 --- [clientes-api] [           main] com.autobots.clientes.ClientesApiTests   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:52:56.229-03:00  INFO 3048 --- [clientes-api] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:52:56.229-03:00  INFO 3048 --- [clientes-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:52:56.233-03:00  INFO 3048 --- [clientes-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-06T18:52:56.349-03:00  INFO 3048 --- [clientes-api] [           main] com.autobots.clientes.ClientesApiTests   : Started ClientesApiTests in 1.866 seconds (process running for 2.916)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.124 s -- in com.autobots.clientes.ClientesApiTests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ clientes-api ---
+[INFO] Building jar: C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\clientes-api\target\clientes-api-1.0.0.jar
+[INFO]
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ clientes-api ---
+[INFO] Replacing main artifact C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\clientes-api\target\clientes-api-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\clientes-api\target\clientes-api-1.0.0.jar.original
+[INFO]
+[INFO] -------------------< com.autobots:funcionarios-api >--------------------
+[INFO] Building funcionarios-api 1.0.0                                    [5/8]
+[INFO]   from funcionarios-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- clean:3.5.0:clean (default-clean) @ funcionarios-api ---
+[INFO] Deleting C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\funcionarios-api\target
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ funcionarios-api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ funcionarios-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ funcionarios-api ---
+[INFO] skip non existing resourceDirectory C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\funcionarios-api\src\test\resources
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ funcionarios-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ funcionarios-api ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.autobots.funcionarios.FuncionariosApiTests
+18:52:59.282 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.funcionarios.FuncionariosApiTests]: FuncionariosApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:52:59.389 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.funcionarios.FuncionariosApplication for test class com.autobots.funcionarios.FuncionariosApiTests
+18:52:59.481 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.funcionarios.FuncionariosApiTests]: FuncionariosApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:52:59.484 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.funcionarios.FuncionariosApplication for test class com.autobots.funcionarios.FuncionariosApiTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:52:59.835-03:00  INFO 5588 --- [funcionarios-api] [           main] c.a.funcionarios.FuncionariosApiTests    : Starting FuncionariosApiTests using Java 17.0.20.1 with PID 5588 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\funcionarios-api)
+2026-12-06T18:52:59.837-03:00  INFO 5588 --- [funcionarios-api] [           main] c.a.funcionarios.FuncionariosApiTests    : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:53:01.336-03:00  INFO 5588 --- [funcionarios-api] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:53:01.336-03:00  INFO 5588 --- [funcionarios-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:53:01.339-03:00  INFO 5588 --- [funcionarios-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-06T18:53:01.460-03:00  INFO 5588 --- [funcionarios-api] [           main] c.a.funcionarios.FuncionariosApiTests    : Started FuncionariosApiTests in 1.921 seconds (process running for 2.92)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.153 s -- in com.autobots.funcionarios.FuncionariosApiTests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ funcionarios-api ---
+[INFO] Building jar: C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\funcionarios-api\target\funcionarios-api-1.0.0.jar
+[INFO]
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ funcionarios-api ---
+[INFO] Replacing main artifact C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\funcionarios-api\target\funcionarios-api-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\funcionarios-api\target\funcionarios-api-1.0.0.jar.original
+[INFO]
+[INFO] ---------------------< com.autobots:catalogo-api >----------------------
+[INFO] Building catalogo-api 1.0.0                                        [6/8]
+[INFO]   from catalogo-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- clean:3.5.0:clean (default-clean) @ catalogo-api ---
+[INFO] Deleting C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\catalogo-api\target
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo-api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ catalogo-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo-api ---
+[INFO] skip non existing resourceDirectory C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\catalogo-api\src\test\resources
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ catalogo-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ catalogo-api ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.autobots.catalogo.CatalogoApiTests
+18:53:04.761 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.catalogo.CatalogoApiTests]: CatalogoApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:53:04.878 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.catalogo.CatalogoApplication for test class com.autobots.catalogo.CatalogoApiTests
+18:53:04.970 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.catalogo.CatalogoApiTests]: CatalogoApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:53:04.976 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.catalogo.CatalogoApplication for test class com.autobots.catalogo.CatalogoApiTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:53:05.321-03:00  INFO 7772 --- [catalogo-api] [           main] com.autobots.catalogo.CatalogoApiTests   : Starting CatalogoApiTests using Java 17.0.20.1 with PID 7772 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\catalogo-api)
+2026-12-06T18:53:05.323-03:00  INFO 7772 --- [catalogo-api] [           main] com.autobots.catalogo.CatalogoApiTests   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:53:06.870-03:00  INFO 7772 --- [catalogo-api] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:53:06.870-03:00  INFO 7772 --- [catalogo-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:53:06.873-03:00  INFO 7772 --- [catalogo-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-06T18:53:06.990-03:00  INFO 7772 --- [catalogo-api] [           main] com.autobots.catalogo.CatalogoApiTests   : Started CatalogoApiTests in 1.958 seconds (process running for 3.11)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.223 s -- in com.autobots.catalogo.CatalogoApiTests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ catalogo-api ---
+[INFO] Building jar: C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\catalogo-api\target\catalogo-api-1.0.0.jar
+[INFO]
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ catalogo-api ---
+[INFO] Replacing main artifact C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\catalogo-api\target\catalogo-api-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\catalogo-api\target\catalogo-api-1.0.0.jar.original
+[INFO]
+[INFO] ----------------------< com.autobots:vendas-api >-----------------------
+[INFO] Building vendas-api 1.0.0                                          [7/8]
+[INFO]   from vendas-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- clean:3.5.0:clean (default-clean) @ vendas-api ---
+[INFO] Deleting C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\vendas-api\target
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ vendas-api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ vendas-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ vendas-api ---
+[INFO] skip non existing resourceDirectory C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\vendas-api\src\test\resources
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ vendas-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ vendas-api ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.autobots.vendas.VendasApiTests
+18:53:10.288 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.vendas.VendasApiTests]: VendasApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:53:10.404 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.vendas.VendasApplication for test class com.autobots.vendas.VendasApiTests
+18:53:10.502 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.vendas.VendasApiTests]: VendasApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:53:10.506 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.vendas.VendasApplication for test class com.autobots.vendas.VendasApiTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:53:10.851-03:00  INFO 12548 --- [vendas-api] [           main] com.autobots.vendas.VendasApiTests       : Starting VendasApiTests using Java 17.0.20.1 with PID 12548 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\vendas-api)
+2026-12-06T18:53:10.853-03:00  INFO 12548 --- [vendas-api] [           main] com.autobots.vendas.VendasApiTests       : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:53:12.250-03:00  INFO 12548 --- [vendas-api] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:53:12.250-03:00  INFO 12548 --- [vendas-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:53:12.253-03:00  INFO 12548 --- [vendas-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-06T18:53:12.349-03:00  INFO 12548 --- [vendas-api] [           main] com.autobots.vendas.VendasApiTests       : Started VendasApiTests in 1.784 seconds (process running for 3.092)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.023 s -- in com.autobots.vendas.VendasApiTests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ vendas-api ---
+[INFO] Building jar: C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\vendas-api\target\vendas-api-1.0.0.jar
+[INFO]
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ vendas-api ---
+[INFO] Replacing main artifact C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\vendas-api\target\vendas-api-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\vendas-api\target\vendas-api-1.0.0.jar.original
+[INFO]
+[INFO] ---------------------< com.autobots:veiculos-api >----------------------
+[INFO] Building veiculos-api 1.0.0                                        [8/8]
+[INFO]   from veiculos-api\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- clean:3.5.0:clean (default-clean) @ veiculos-api ---
+[INFO] Deleting C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\veiculos-api\target
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ veiculos-api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.15.0:compile (default-compile) @ veiculos-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ veiculos-api ---
+[INFO] skip non existing resourceDirectory C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\veiculos-api\src\test\resources
+[INFO]
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ veiculos-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ veiculos-api ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.autobots.veiculos.VeiculosApiTests
+18:53:15.623 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.veiculos.VeiculosApiTests]: VeiculosApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:53:15.788 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.veiculos.VeiculosApplication for test class com.autobots.veiculos.VeiculosApiTests
+18:53:15.937 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.autobots.veiculos.VeiculosApiTests]: VeiculosApiTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:53:15.941 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.autobots.veiculos.VeiculosApplication for test class com.autobots.veiculos.VeiculosApiTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-06T18:53:16.497-03:00  INFO 12376 --- [veiculos-api] [           main] com.autobots.veiculos.VeiculosApiTests   : Starting VeiculosApiTests using Java 17.0.20.1 with PID 12376 (started by felip in C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\veiculos-api)
+2026-12-06T18:53:16.500-03:00  INFO 12376 --- [veiculos-api] [           main] com.autobots.veiculos.VeiculosApiTests   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T18:53:18.247-03:00  INFO 12376 --- [veiculos-api] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T18:53:18.248-03:00  INFO 12376 --- [veiculos-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T18:53:18.252-03:00  INFO 12376 --- [veiculos-api] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 4 ms
+2026-12-06T18:53:18.356-03:00  INFO 12376 --- [veiculos-api] [           main] com.autobots.veiculos.VeiculosApiTests   : Started VeiculosApiTests in 2.336 seconds (process running for 3.736)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.887 s -- in com.autobots.veiculos.VeiculosApiTests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ veiculos-api ---
+[INFO] Building jar: C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\veiculos-api\target\veiculos-api-1.0.0.jar
+[INFO]
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ veiculos-api ---
+[INFO] Replacing main artifact C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\veiculos-api\target\veiculos-api-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\felip\Documents\Codex\2026-11-16\cara\outputs\AV5-WEBIII\veiculos-api\target\veiculos-api-1.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary:
+[INFO]
+[INFO] automanager 0.0.1-SNAPSHOT ......................... SUCCESS [ 33.429 s]
+[INFO] AutoBots AV5 - integracao HTTP 1.0.0 ............... SUCCESS [  0.002 s]
+[INFO] api-comum 1.0.0 .................................... SUCCESS [  6.618 s]
+[INFO] clientes-api 1.0.0 ................................. SUCCESS [  5.157 s]
+[INFO] funcionarios-api 1.0.0 ............................. SUCCESS [  5.116 s]
+[INFO] catalogo-api 1.0.0 ................................. SUCCESS [  5.534 s]
+[INFO] vendas-api 1.0.0 ................................... SUCCESS [  5.293 s]
+[INFO] veiculos-api 1.0.0 ................................. SUCCESS [  6.146 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:07 min
+[INFO] Finished at: 2026-12-06T18:53:19-03:00
+[INFO] ------------------------------------------------------------------------

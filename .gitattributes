@@ -1,0 +1,7 @@
+* text=auto eol=lf
+automanager/mvnw text eol=lf
+automanager/mvnw.cmd text eol=crlf
+
+mvnw text eol=lf
+mvnw.cmd text eol=crlf
+*.sh text eol=lf

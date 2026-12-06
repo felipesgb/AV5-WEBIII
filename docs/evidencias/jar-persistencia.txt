@@ -1,0 +1,4 @@
+Primeiro início sem senha: recusado, sem senha padrão.
+Demonstração PowerShell contra o JAR: aprovada.
+Reinício sem variável de bootstrap: administrador, vendas, chave e JWT preservados.
+JAR real e persistência: APROVADOS.

@@ -1,0 +1,237 @@
+{
+  "info": {
+    "name": "AutoBots AV5 - cinco APIs JWT",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:8080",
+      "type": "string"
+    },
+    {
+      "key": "clientesBase",
+      "value": "http://127.0.0.1:8081",
+      "type": "string"
+    },
+    {
+      "key": "funcionariosBase",
+      "value": "http://127.0.0.1:8082",
+      "type": "string"
+    },
+    {
+      "key": "catalogoBase",
+      "value": "http://127.0.0.1:8083",
+      "type": "string"
+    },
+    {
+      "key": "vendasBase",
+      "value": "http://127.0.0.1:8084",
+      "type": "string"
+    },
+    {
+      "key": "veiculosBase",
+      "value": "http://127.0.0.1:8085",
+      "type": "string"
+    },
+    {
+      "key": "nomeUsuario",
+      "value": "admin",
+      "type": "string"
+    },
+    {
+      "key": "senha",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "empresaId",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "key": "inicio",
+      "value": "2026-01-01",
+      "type": "string"
+    },
+    {
+      "key": "fim",
+      "value": "2026-12-31",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Login JWT no AutoManager",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base}}/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nomeUsuario\": \"{{nomeUsuario}}\",\n  \"senha\": \"{{senha}}\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Login aprovado', () => pm.response.to.have.status(200));",
+              "if (pm.response.code === 200) pm.collectionVariables.set('token', pm.response.json().token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Identidade atual",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/hal+json, application/json"
+          }
+        ],
+        "url": "{{base}}/auth/me"
+      }
+    },
+    {
+      "name": "Consultar clientes",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/hal+json, application/json"
+          }
+        ],
+        "url": "{{clientesBase}}/empresas/{{empresaId}}/clientes?pagina=0&tamanho=50"
+      }
+    },
+    {
+      "name": "Consultar funcionarios",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/hal+json, application/json"
+          }
+        ],
+        "url": "{{funcionariosBase}}/empresas/{{empresaId}}/funcionarios?pagina=0&tamanho=50"
+      }
+    },
+    {
+      "name": "Consultar catalogo",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/hal+json, application/json"
+          }
+        ],
+        "url": "{{catalogoBase}}/empresas/{{empresaId}}/catalogo?pagina=0&tamanho=50"
+      }
+    },
+    {
+      "name": "Consultar vendas",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/hal+json, application/json"
+          }
+        ],
+        "url": "{{vendasBase}}/empresas/{{empresaId}}/vendas?pagina=0&tamanho=50&inicio={{inicio}}&fim={{fim}}"
+      }
+    },
+    {
+      "name": "Consultar veiculos",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/hal+json, application/json"
+          }
+        ],
+        "url": "{{veiculosBase}}/empresas/{{empresaId}}/veiculos?pagina=0&tamanho=50"
+      }
+    }
+  ]
+}

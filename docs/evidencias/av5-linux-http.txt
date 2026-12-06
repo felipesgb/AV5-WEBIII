@@ -1,0 +1,7 @@
+Dados de duas empresas criados por HTTP no AutoManager.
+clientes-api: JWT, perfil, isolamento por empresa e resposta completa aprovados.
+funcionarios-api: JWT, perfil, isolamento por empresa e resposta completa aprovados.
+catalogo-api: JWT, perfil, isolamento por empresa e resposta completa aprovados.
+vendas-api: JWT, perfil, isolamento por empresa e resposta completa aprovados.
+veiculos-api: JWT, perfil, isolamento por empresa e resposta completa aprovados.
+AV5 JAVA: INTEGRACAO APROVADA. 75 respostas HTTP verificadas; paginacao, periodo inclusivo, atualizacao e revogacao nos cinco servicos.

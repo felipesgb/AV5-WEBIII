@@ -1,0 +1,11 @@
+**/data/
+**/target/
+**/.env
+**/*.log
+work/
+
+.env
+.execucao/
+
+**/__pycache__/
+*.pyc
